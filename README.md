@@ -65,7 +65,7 @@ Testing across 111 monthly observations shows that **a BI Rate hike acts as an u
 ---
 
 ## 4. Data Sources
-* **Benchmark Policy Rate:** Bank Indonesia (BI-Rate / BI 7-Day Reverse Repo Rate).
+* **Benchmark Policy Rate:** Bank Indonesia (BI-Rate).
 * **Consumer Lending Rate:** Badan Pusat Statistik (BPS) — *Suku Bunga Kredit Rupiah Bank Swasta Nasional (Konsumsi)*.
 * **Automotive Retail Sales:** GAIKINDO — Monthly National Retail Car Sales (`2017–2026`).
 
